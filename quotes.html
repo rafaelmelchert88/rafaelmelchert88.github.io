@@ -1,204 +1,221 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
-    <title>Favorite Quotes | Rafael Melchert</title>
-    <meta name="description" content="A personal collection of favorite quotes on growth, creativity, philosophy, work, and living intentionally.">
-    <link rel="canonical" href="https://rafaelmelchert88.github.io/quotes.html">
-    <meta name="author" content="Rafael Melchert">
-    <meta name="robots" content="index, follow">
-
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Rafael Melchert">
-    <meta property="og:title" content="Favorite Quotes">
-    <meta property="og:description" content="A personal collection of quotes on growth, creativity, philosophy, work, and intentional living.">
-    <meta property="og:url" content="https://rafaelmelchert88.github.io/quotes.html">
-
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Favorite Quotes">
-    <meta name="twitter:description" content="A personal collection of quotes on growth, creativity, philosophy, work, and intentional living.">
-    
-    <link rel="stylesheet" href="/assets/css/styles.css" type="text/css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" type="text/css">
-</head>
-<body>
-  <header>
-    <nav class="navbar" role="navigation" aria-label="Main navigation">
-      <div class="navbar-top">
-        <div class="title">
-            <a href="/">Rafael Melchert</a>
-        </div>
-
-        <button
-          class="menu-icon"
-          type="button"
-          aria-label="Open menu"
-          aria-expanded="false"
-          aria-controls="primary-navigation"
-        >
-          <span aria-hidden="true">&#9776;</span>
-        </button>
-
-        <div id="primary-navigation" class="links nav-links">
-          <a href="/about.html">About</a>
-          <a href="/values.html">Values</a>
-          <a href="/quotes.html">Quotes</a>
-          <a href="/notes.html">Notes</a>
-          <a href="/blog.html">Blog</a>
-        </div>
-        <!-- <div class="spacer"></div> -->
-        <div class="social-icons" aria-label="Social links">
-          <a href="https://www.instagram.com/rafaelmelchert88" target="_blank" rel="noopener noreferrer" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.linkedin.com/in/rafaelmelchert88" target="_blank" rel="noopener noreferrer" class="linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://www.strava.com/athletes/79145788" target="_blank" rel="noopener noreferrer" class="strava" aria-label="Strava"><i class="fab fa-strava"></i></a>
-          <a href="https://github.com/rafaelmelchert88" target="_blank" rel="noopener noreferrer" class="github" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <!-- <a href="https://www.twitter.com/rafaelmelchert" target="_blank" rel="noopener noreferrer sponsored" class="twitter" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a> -->
-        </div>
-      </div>
-
-      <div class="navbar-bottom">
-        <!-- <div class="language-switcher">
-          <a href="index.html">🇧🇷 PT</a> |
-          <a href="index.en.html">🇬🇧 EN</a> |
-          <a href="index.fr.html">🇫🇷 FR</a>
-        </div>
-        <div class="social-icons" aria-label="Social links">
-          <a href="https://www.instagram.com/rafaelmelchert88" target="_blank" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.linkedin.com/in/rafaelmelchert88" target="_blank" class="linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://www.strava.com/athletes/79145788" target="_blank" class="strava" aria-label="Strava"><i class="fab fa-strava"></i></a>
-          <a href="https://www.twitter.com/rafaelmelchert" target="_blank" class="twitter" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-        </div> -->
-      </div>
-    </nav>
-  </header>
-  
-    <div class="hero">
-        <h1 class="page-title">Quotes</h1>
-    </div>
-
-    <div class="content">
-        <p>
-            A personal collection of passages I have saved from books, essays, and writers
-            whose work has shaped how I think about growth, creativity, philosophy, and life.
-        </p>
+    <head>
+        <!-- Essential metadata -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
-        <!-- Search bar -->
-        <label for="searchInput">Search quotes</label>
-        <input 
-            type="search" 
-            id="searchInput" 
-            placeholder="Search quotes or authors..." 
-            style="width:100%; padding:10px; margin-bottom:20px; font-size:16px;">
+        <!-- SEO -->
+        <title>Favorite Quotes | Rafael Melchert</title>
+        <meta name="description" content="A personal collection of favorite quotes on growth, creativity, philosophy, work, and living intentionally.">
+        <meta name="author" content="Rafael Melchert">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="https://rafaelmelchert88.github.io/quotes.html">
 
-        <!-- Scroll-to-Top Button -->
-        <button id="scrollTopBtn" title="Go to top">↑</button>
+        <!-- Open Graph -->
+        <meta property="og:type" content="website">
+        <meta property="og:site_name" content="Rafael Melchert">
+        <meta property="og:title" content="Favorite Quotes">
+        <meta property="og:description" content="A personal collection of quotes on growth, creativity, philosophy, work, and intentional living.">
+        <meta property="og:url" content="https://rafaelmelchert88.github.io/quotes.html">
+        <meta property="og:image" content="https://rafaelmelchert88.github.io/assets/images/default-og.jpg">
+        <meta property="og:image:width" content="1648">
+        <meta property="og:image:height" content="928">
+        <meta property="og:image:alt" content="A sailboat on the sea at sunset">
 
-        <!-- Quotes will be loaded here dynamically -->
-        <div id="quotes-container"></div>
-    </div>
+        <!-- Twitter / X -->
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:title" content="Favorite Quotes">
+        <meta name="twitter:description" content="A personal collection of quotes on growth, creativity, philosophy, work, and intentional living.">
+        <meta name="twitter:image" content="https://rafaelmelchert88.github.io/assets/images/default-og.jpg">
+        <meta name="twitter:image:alt" content="A sailboat on the sea at sunset">
 
-    <div class="footer">
-        &copy; <span id="year"></span> Rafael Melchert. All rights reserved.
-    </div>
-
-    <script>
-        document.getElementById("year").textContent = new Date().getFullYear();
-
-        const menuButton = document.querySelector(".menu-icon");
-        const navLinks = document.getElementById("primary-navigation");
-
-        function setMenuState(isOpen) {
-            navLinks.classList.toggle("active", isOpen);
-            menuButton.setAttribute("aria-expanded", String(isOpen));
-            menuButton.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
-        }
-
-        menuButton.addEventListener("click", () => {
-            const isOpen = menuButton.getAttribute("aria-expanded") === "true";
-            setMenuState(!isOpen);
-        });
-
-        document.addEventListener("keydown", (event) => {
-            if (event.key === "Escape") {
-            setMenuState(false);
-            menuButton.focus();
-            }
-        });
-
-        navLinks.addEventListener("click", (event) => {
-            if (event.target.matches("a")) {
-            setMenuState(false);
-            }
-        });
-
-        async function loadQuotes() {
-            try {
-                const response = await fetch('/assets/data/quotes.json');
-                const data = await response.json();
-                const quotesContainer = document.getElementById('quotes-container');
-
-                data.forEach(quote => {
-                    const quoteElement = document.createElement('div');
-                    quoteElement.className = 'quote';
-
-                    // Book part with optional affiliate link
-                    const bookPart = quote.book ? (quote.affiliate_link ? 
-                        `<a href="${quote.affiliate_link}" target="_blank" rel="noopener noreferrer "><em>${quote.book}</em></a>` : 
-                        `<em>${quote.book}</em>`) : '';
-
-                    // Author URL link from JSON
-                    const authorUrl = quote.author_url ?
-                        '<a href="' + quote.author_url + '" target="_blank" rel="noopener noreferrer">' + quote.author + '</a>' :
-                        quote.author;                    
-                    
-                    quoteElement.innerHTML = `
-                        <p>"${quote.quote}"</p>
-                        <p class="quote-author">— ${authorUrl}${bookPart ? `, ${bookPart}` : ''}</p>
-                    `;
-                    quotesContainer.appendChild(quoteElement);
-                });
-
-                // Search filter
-                document.getElementById('searchInput').addEventListener('input', function() {
-                    const searchTerm = this.value.toLowerCase();
-                    document.querySelectorAll('.quote').forEach(quote => {
-                        quote.style.display = quote.innerText.toLowerCase().includes(searchTerm) ? '' : 'none';
-                    });
-                });
-
-            } catch (error) {
-                console.error('Error loading quotes:', error);
-            }
-        }
-
-        const scrollTopBtn = document.getElementById('scrollTopBtn');
-        window.onscroll = function() {
-            scrollTopBtn.style.display = document.documentElement.scrollTop > 200 ? 'block' : 'none';
-        };
-        scrollTopBtn.onclick = function() {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        };
-
-        document.addEventListener('DOMContentLoaded', loadQuotes);
-    </script>
-
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        "name": "Favorite Quotes",
-        "description": "A personal collection of favorite quotes on growth, creativity, philosophy, work, and intentional living.",
-        "url": "https://rafaelmelchert88.github.io/quotes.html",
-        "author": {
+        <!-- Structured Data -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": "Favorite Quotes",
+            "description": "A personal collection of favorite quotes on growth, creativity, philosophy, work, and intentional living.",
+            "url": "https://rafaelmelchert88.github.io/quotes.html",
+            "author": {
             "@type": "Person",
             "name": "Rafael Melchert"
+            }
         }
-    }
-    </script>
+        </script>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/js/all.min.js"></script>
-</body>
+        <!-- Icons -->
+        <link rel="icon" href="/assets/images/favicon.ico" type="image/x-icon">
+
+        <!-- Stylesheets -->
+        <link rel="stylesheet" href="/assets/css/styles.css" type="text/css">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" type="text/css">
+
+    </head>
+    <body>
+        <header>
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="navbar-top">
+                <div class="title">
+                    <a href="/">Rafael Melchert</a>
+                </div>
+
+                <button
+                class="menu-icon"
+                type="button"
+                aria-label="Open menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation"
+                >
+                <span aria-hidden="true">&#9776;</span>
+                </button>
+
+                <div id="primary-navigation" class="links nav-links">
+                <a href="/about.html">About</a>
+                <a href="/values.html">Values</a>
+                <a href="/quotes.html">Quotes</a>
+                <a href="/notes.html">Notes</a>
+                <a href="/blog.html">Blog</a>
+                </div>
+                <!-- <div class="spacer"></div> -->
+                <div class="social-icons" aria-label="Social links">
+                <a href="https://www.instagram.com/rafaelmelchert88" target="_blank" rel="noopener noreferrer" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/rafaelmelchert88" target="_blank" rel="noopener noreferrer" class="linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.strava.com/athletes/79145788" target="_blank" rel="noopener noreferrer" class="strava" aria-label="Strava"><i class="fab fa-strava"></i></a>
+                <a href="https://github.com/rafaelmelchert88" target="_blank" rel="noopener noreferrer" class="github" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <!-- <a href="https://www.twitter.com/rafaelmelchert" target="_blank" rel="noopener noreferrer sponsored" class="twitter" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a> -->
+                </div>
+            </div>
+
+            <div class="navbar-bottom">
+                <!-- <div class="language-switcher">
+                <a href="index.html">🇧🇷 PT</a> |
+                <a href="index.en.html">🇬🇧 EN</a> |
+                <a href="index.fr.html">🇫🇷 FR</a>
+                </div>
+                <div class="social-icons" aria-label="Social links">
+                <a href="https://www.instagram.com/rafaelmelchert88" target="_blank" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/rafaelmelchert88" target="_blank" class="linkedin" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.strava.com/athletes/79145788" target="_blank" class="strava" aria-label="Strava"><i class="fab fa-strava"></i></a>
+                <a href="https://www.twitter.com/rafaelmelchert" target="_blank" class="twitter" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                </div> -->
+            </div>
+            </nav>
+        </header>
+  
+        <div class="hero">
+            <h1 class="page-title">Quotes</h1>
+        </div>
+
+        <div class="content">
+            <p>
+                A personal collection of passages I have saved from books, essays, and writers
+                whose work has shaped how I think about growth, creativity, philosophy, and life.
+            </p>
+            
+            <!-- Search bar -->
+            <label for="searchInput">Search quotes</label>
+            <input 
+                type="search" 
+                id="searchInput" 
+                placeholder="Search quotes or authors..." 
+                style="width:100%; padding:10px; margin-bottom:20px; font-size:16px;">
+
+            <!-- Scroll-to-Top Button -->
+            <button id="scrollTopBtn" title="Go to top">↑</button>
+
+            <!-- Quotes will be loaded here dynamically -->
+            <div id="quotes-container"></div>
+        </div>
+
+        <div class="footer">
+            &copy; <span id="year"></span> Rafael Melchert. All rights reserved.
+        </div>
+
+        <script>
+            document.getElementById("year").textContent = new Date().getFullYear();
+
+            const menuButton = document.querySelector(".menu-icon");
+            const navLinks = document.getElementById("primary-navigation");
+
+            function setMenuState(isOpen) {
+                navLinks.classList.toggle("active", isOpen);
+                menuButton.setAttribute("aria-expanded", String(isOpen));
+                menuButton.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+            }
+
+            menuButton.addEventListener("click", () => {
+                const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+                setMenuState(!isOpen);
+            });
+
+            document.addEventListener("keydown", (event) => {
+                if (event.key === "Escape") {
+                setMenuState(false);
+                menuButton.focus();
+                }
+            });
+
+            navLinks.addEventListener("click", (event) => {
+                if (event.target.matches("a")) {
+                setMenuState(false);
+                }
+            });
+
+            async function loadQuotes() {
+                try {
+                    const response = await fetch('/assets/data/quotes.json');
+                    const data = await response.json();
+                    const quotesContainer = document.getElementById('quotes-container');
+
+                    data.forEach(quote => {
+                        const quoteElement = document.createElement('div');
+                        quoteElement.className = 'quote';
+
+                        // Book part with optional affiliate link
+                        const bookPart = quote.book ? (quote.affiliate_link ? 
+                            `<a href="${quote.affiliate_link}" target="_blank" rel="noopener noreferrer "><em>${quote.book}</em></a>` : 
+                            `<em>${quote.book}</em>`) : '';
+
+                        // Author URL link from JSON
+                        const authorUrl = quote.author_url ?
+                            '<a href="' + quote.author_url + '" target="_blank" rel="noopener noreferrer">' + quote.author + '</a>' :
+                            quote.author;                    
+                        
+                        quoteElement.innerHTML = `
+                            <p>"${quote.quote}"</p>
+                            <p class="quote-author">— ${authorUrl}${bookPart ? `, ${bookPart}` : ''}</p>
+                        `;
+                        quotesContainer.appendChild(quoteElement);
+                    });
+
+                    // Search filter
+                    document.getElementById('searchInput').addEventListener('input', function() {
+                        const searchTerm = this.value.toLowerCase();
+                        document.querySelectorAll('.quote').forEach(quote => {
+                            quote.style.display = quote.innerText.toLowerCase().includes(searchTerm) ? '' : 'none';
+                        });
+                    });
+
+                } catch (error) {
+                    console.error('Error loading quotes:', error);
+                }
+            }
+
+            const scrollTopBtn = document.getElementById('scrollTopBtn');
+            window.onscroll = function() {
+                scrollTopBtn.style.display = document.documentElement.scrollTop > 200 ? 'block' : 'none';
+            };
+            scrollTopBtn.onclick = function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            };
+
+            document.addEventListener('DOMContentLoaded', loadQuotes);
+        </script>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/js/all.min.js"></script>
+
+    </body>
 </html>
