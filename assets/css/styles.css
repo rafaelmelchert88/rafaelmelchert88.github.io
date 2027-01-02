@@ -144,6 +144,11 @@ a:hover {
     letter-spacing: 0.5px;
 }
 
+.footer a {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
 /* Responsive Styles */
 @media (max-width: 768px) {
 
